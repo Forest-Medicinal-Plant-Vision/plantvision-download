@@ -1,13 +1,10 @@
----
-layout: null
----
-{% capture build_version %}{% include_relative downloads/version.txt %}{% endcapture %}{% assign version = build_version | strip %}
 <!doctype html>
 <html lang="vi">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="PlantVision giúp bạn nhận diện, tra cứu và lưu lại các cây dược liệu.">
+  <script src="download.js" defer></script>
   <title>PlantVision — Nhận diện cây dược liệu</title>
   <link rel="icon" href="icon.jpg">
   <link rel="stylesheet" href="style.css">
@@ -20,8 +17,8 @@ layout: null
         <h1>Nhận diện cây dược liệu từ ảnh</h1>
         <p>Chụp ảnh hoặc chọn ảnh có sẵn để nhận gợi ý tên cây, tra cứu thông tin và lưu cây vào bộ sưu tập của bạn.</p>
         <div class="actions">
-          <a class="download" href="downloads/PlantVision.apk" download="PlantVision-v{{ version }}.apk">Tải APK cho Android</a>
-          <span class="version">Phiên bản {{ version }}</span>
+          <a class="download" href="https://github.com/Forest-Medicinal-Plant-Vision/plantvision-download/releases/download/v1.0.0-1003/PlantVision.apk" download="PlantVision-v1.0.0-1003.apk">Tải APK cho Android</a>
+          <span class="version">Phiên bản 1.0.0-1003</span>
         </div>
         <p class="note">Android 7.0 trở lên. Mở tệp APK sau khi tải để cài đặt.</p>
       </div>
