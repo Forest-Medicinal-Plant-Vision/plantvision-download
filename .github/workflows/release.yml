@@ -25,10 +25,13 @@ jobs:
           sha256sum --check PlantVision.apk.sha256
           read -r version < version.txt
           [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+-[0-9]+$ ]]
+          asset="PlantVision-v$version.apk"
+          cp PlantVision.apk "$asset"
+          sha256sum "$asset" > "$asset.sha256"
           if gh release view "v$version" >/dev/null 2>&1; then
-            gh release upload "v$version" PlantVision.apk PlantVision.apk.sha256 --clobber
+            gh release upload "v$version" PlantVision.apk PlantVision.apk.sha256 "$asset" "$asset.sha256" --clobber
           else
-            gh release create "v$version" PlantVision.apk PlantVision.apk.sha256 \
+            gh release create "v$version" PlantVision.apk PlantVision.apk.sha256 "$asset" "$asset.sha256" \
               --target "$GITHUB_SHA" --title "PlantVision $version" \
-              --notes 'Tải PlantVision.apk để cài đặt PlantVision trên Android.'
+              --notes 'Táº£i PlantVision.apk Ä‘á»ƒ cÃ i Ä‘áº·t PlantVision trÃªn Android.'
           fi
