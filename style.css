@@ -48,3 +48,8 @@ main > .note { margin: 0; }
   .hero { gap: 16px; }
   h1 { font-size: 22px; }
 }
+@media (max-width: 420px) {
+  .actions { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .download { text-align: center; padding-inline: 8px; }
+  .version { overflow-wrap: anywhere; }
+}
